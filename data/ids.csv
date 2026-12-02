@@ -55684,7 +55684,6 @@ spaechele;Spächele;;
 spaechelein;Spächelein;;
 spaecheln;spächeln;;86
 spachen;Spachen;;86
-spacht;Spacht;;
 spachtel;Spachtel;;86
 spaechtel;Spächtel;;86
 spachteln;spachteln;;86
@@ -57139,10 +57138,9 @@ staette;Stätte;;90
 statt-finden;statt-finden;;90
 statt-halter;Statt-halter;;90
 staettig;stättig;;90
-staettisch;stättisch;;90
 stattlich;stattlich;;90
 statue;Statue;;90
-statute;Statuten;;90
+statute;Statut;;90
 statzen-matten;Statzen-matten;;90
 statzgeln;statzge(l)n;;90
 staetzle;Stätzle;;90
@@ -57188,12 +57186,12 @@ stauden-bene;Stauden-bene;;90
 stauden-bohne;Stauden-bohne;;90
 stauden-hag;Stauden-hag;;90
 stauden-holder;Stauden-holder;;90
-stauden-hopper;Stauden-hopper;;
-stauden-jucker;Stauden-jucker;;
+stauden-hopper;Stauden-hopper;;90
+stauden-jucker;Stauden-jucker;;90
 stauden-korn;Stauden-korn;;90
 stauden-lupfen;Stauden-lupfen;;90
 stauden-matten;Stauden-matten;;90
-stauden-schlupfer;Stauden-schlupfer;;
+stauden-schlupfer;Stauden-schlupfer;;90
 stauden-weg;Stauden-weg;;90
 stauden-wiese;Stauden-wiese;;90
 staeudich;Stäudich;;90
@@ -69692,7 +69690,7 @@ statizie;Statiz(i)e;;90
 plank-statt;Plank-statt;;4
 statten;statten;;
 windisch_2;wind(i)sch;;
-statuieren;statuieren;;
+statuieren;statuieren;;90
 statur;Statur;;90
 stat-trumm-kegel;Stattrumm-kegel;;90
 staub-hudel;Staub-hudel;;90
@@ -81064,7 +81062,9 @@ starr-koepficht;starr-köpficht;;
 stat;stat;;
 statizee;Statiz(e)e;;
 statt_2;statt;;
+staettisch_2;stättisch;;
 stat-trum-kegel;Stat-trum-kegel;;
+statute_2;Statute;;
 statzgen;statzgen;;
 staeuberle;Stäuberle;;
 staubert_2;staubert;;
