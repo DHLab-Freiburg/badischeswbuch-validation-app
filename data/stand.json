@@ -1,5 +1,5 @@
 {
-    "erzeugt": "2026-12-04",
+    "erzeugt": "2026-12-07",
     "hinweis": "Abzüge, nicht von Hand ändern; erzeugt mit neuaufbau/anwendung/bin/app_daten.php",
     "dateien": {
         "sources.csv": {
@@ -19,5 +19,5 @@
             "zeilen": 81506
         }
     },
-    "datenstand": "Abzug des Altsystems vom 04.12.2026"
+    "datenstand": "Abzug des Altsystems vom 07.12.2026"
 }
