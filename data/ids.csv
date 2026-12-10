@@ -57175,8 +57175,6 @@ stauchen-weiss;stauchen-weiß;;90
 staucher;Staucher;;90
 staeuchler;Stäuchler;;90
 staude;Staude;;90
-staeudele;Stäudele;;
-stauden;Stauden;;
 stauden-acker;Stauden-acker;;90
 stauden-bene;Stauden-bene;;90
 stauden-bohne;Stauden-bohne;;90
@@ -57191,18 +57189,13 @@ stauden-schlupfer;Stauden-schlupfer;;90
 stauden-weg;Stauden-weg;;90
 stauden-wiese;Stauden-wiese;;90
 staeudich;Stäudich;;90
-staeudle;Stäudle;;
 staeudler;Stäudler;;90
-staeudler-steige;Stäudler-steige;;
 staeudle-weg;Stäudle-weg;;90
 staue;Staue;;90
 stauen;stauen;;90
 stauf;Stauf;;90
 staufen;Staufen;;90
 staeufen;stäufen;;90
-staufer-steige;Staufer-steig(e);;
-staufer-strasse;Staufer-straße;;
-staufer-weg;Staufer-weg;;
 staumen;staumen;;90
 staunen;staunen;;90
 staunend;staunend;;90
@@ -69732,7 +69725,7 @@ stadt-schminkel;Stadt-schminkel;;
 stadt-schmuetzer;Stadt-schmützer;;
 stadt-streicher;Stadt-streicher;;89
 gest;Gest;;21
-stauffer-buechse;Stauffer-büchse;;
+stauffer-buechse;Stauffer-büchse;;90
 stadt-vagant;Stadt-vagant;;
 stadt-weib;Stadt-weib;;89
 stadt-wiese;Stadt-wiese;;89
@@ -69743,7 +69736,7 @@ stafel;Stafel;;
 stafeln;stafeln;;
 staffe;Staffe;;89
 staffel-buckel;Staffel-buckel;;89
-staufen-berg;Staufen-berg;;
+staufen-berg;Staufen-berg;;90
 aus-staumen;aus-staumen;;
 ver-staumt;ver-staumt;;
 kirchen-staffel;Kirchen-staffel;;39

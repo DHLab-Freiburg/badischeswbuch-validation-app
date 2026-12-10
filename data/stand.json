@@ -1,5 +1,5 @@
 {
-    "erzeugt": "2026-12-07",
+    "erzeugt": "2026-12-10",
     "hinweis": "Abzüge, nicht von Hand ändern; erzeugt mit neuaufbau/anwendung/bin/app_daten.php",
     "dateien": {
         "sources.csv": {
@@ -16,8 +16,8 @@
         },
         "ids.csv": {
             "herkunft": "ID-Register (neuaufbau/transformation/id_register.csv)",
-            "zeilen": 81506
+            "zeilen": 81499
         }
     },
-    "datenstand": "Abzug des Altsystems vom 07.12.2026"
+    "datenstand": "Abzug des Altsystems vom 09.12.2026"
 }
