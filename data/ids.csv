@@ -57205,8 +57205,6 @@ staupe;Staupe;;
 staeupen;stäupen;;90
 staupen-hammer;Staupen-hammer;;90
 staeuperer;Stäuper(e)(r);;90
-staeupere;Stäuper(e);;
-staeuperer_2;Stäuperer;;
 staeupern;stäupern;;90
 stau-see;Stau-see;;90
 stauung;Stauung;;90
@@ -57714,7 +57712,6 @@ stein-wegle;Stein-wegle;;
 stein-weidling;Stein-weidling;;
 stein-weide;Stein-weide;;
 stein-weingarten;Stein-weingarten;;
-sein-wenden;Sein-wenden;;
 stein-werd;Stein-werd;;
 stein-wetzerin;Stein-wetzerin;;
 stein-wiese;Stein-wiese;;
@@ -58636,7 +58633,6 @@ strahlen-berg;Strahlen-berg;;
 strahlen-brunnen;Strahlen-brunnen;;
 strahlen-pilz;Strahlen-pilz;;
 straehler;Strähler;;
-staehles-hau;Stähles-hau;;
 straehles-wiese;Strähles-wiese;;
 strahl-faeule;Strahl-fäule;;
 straehl-haare;Strähl-haare;;
@@ -59935,7 +59931,6 @@ sutzele;Sutzele;;
 sutzeln;sutzeln;;
 suffmernass-stiefel;Suffmernass-stiefel;;
 suffrohr-stiefel;Suffrohr-stiefel;;
-sou-weckle;S(o)u-weckle;;
 swefer;Swefer;;
 sweter;Sweter;;
 syfriden-stueckli;Syfriden-stückli;;
@@ -80946,9 +80941,6 @@ stammtisch-abend;Stammtisch-abend;;89
 un-gestohlen;un-gestohlen;;
 zusammen-stehlen;zusammen-stehlen;;
 staeuperi;Stäuperi;;90
-starbach-weg;Starbach-weg;;
-starbach-boden;Starbach-boden;;
-starbach-baechlein;Starbach-bächlein;;
 steckel-berg;Steckel-berg;;90
 stecken-halt;Stecken-halt;;90
 steck-koepfens;Steck-köpfens;;90
@@ -81103,12 +81095,10 @@ steinechstesstueck;"Steinechstes Stück";;
 stein-haeusle;Stein-häusle;;
 stein-hopfen;Stein-hopfen;;
 stein-roeschen;Stein-röschen;;
-stein-schrannfln;Stein-schrann#FlN;;
 steppeler_2;steppeler;;
 sterchel-bruecke;Sterchel-brücke;;
 sterchel-gasse;Sterchel-gasse;;
 sterin;Sterin;;
-stern-doldepflanzennamedoldigermilchstern;"Stern-dolde#Pflanzenname: doldiger Milchstern";;
 sternen-feld;Sternen-feld;;
 stern-schiessen_2;stern-schießen;;
 stiefmkuetterles-tee;Stiefmkütterles-tee;;
@@ -81126,20 +81116,16 @@ storr-koepfig;storr-köpfig;;
 stradig-schor;Stradig-schor;;
 straehl-kumpel;Strähl-kumpel;;
 strangen-falde;Strangen-falde;;
-strass-burgfamiliennameortsname;"Straß-burg#Familienname; Ortsname";;
-strass-burgerfamilienname;Straß-burger#Familienname;;
 strassen-veraterlis;Straßen-veraterlis;;
 streiche-broeter;Streiche-bröter;;
 stripfele;stripfele;;
 strize-keppe;Strize-keppe;;
 stroemm;strömm;;
-strutfln;Strut#FlN;;
 stuben-gluecke;Stuben-glücke;;
 stur;Stur;;
 sturn-stinker;Sturn-stinker;;
 sturmen;Sturmen;;
 stur-pfankl;Stur-pfankl;;
-stuetzel-wiesefln;Stützel-wiese#FlN;;
 suckere;suckere;;
 suppen-esser_2;suppen-esser;;
 suppen-paetzle;Suppen-pätzle;;
@@ -81178,7 +81164,6 @@ urewndorfergut;"Urewndorfer Gut";;
 urschlechten-muehler;Urschlechten-mühler;;
 ur-schmarket;ur-schmarket;;
 waefern;Wäfern;;
-wagen-ackerfln;Wagen-acker#FlN;;
 wagen-reif_2;wagen-reif;;
 wag-hurst;Wag-hurst;;
 waehe;Wähe;;
@@ -81317,7 +81302,6 @@ winden-schwinge;Winden-schwinge;;
 winds-gewehe;Winds-gewehe;;
 wingerts-pfahl;Wingerts-pfahl;;
 winter-halden;Winter-halden;;
-winter-hauchfln;Winter-hauch#FlN;;
 winter-schaupgen;Winter-schaupgen;;
 winter-zelg;Winter-zelg;;
 wirbele;Wirbele;;
@@ -81339,7 +81323,6 @@ wolliggras;"wollig Gras";;
 wolligwerden;"wollig werden";;
 woert;Wört;;
 wuddel;Wuddel;;
-wuehre-ackerfln;Wühre-acker#FlN;;
 wulli;Wulli;;
 wunde-arznei;Wunde-arznei;;
 wunderlig_2;wunderlig;;
